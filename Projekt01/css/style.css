@@ -107,6 +107,43 @@ a:focus {
 .hero span { color: var(--turkus); }
 
 
+/* Tytuły sekcji z kreską pod spodem */
+.tytul::after {
+  content: "";
+  display: block;
+  width: 260px;
+  height: 4px;
+  margin-top: 10px;
+  background-color: var(--turkus);
+}
+.srodek { text-align: center; }
+.srodek::after { margin-left: auto; margin-right: auto; }
+
+.sekcja { padding-top: 50px; padding-bottom: 50px; }
+
+/* Karty */
+.cechy {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.karta {
+  background-color: var(--karta);
+  border: 1px solid var(--ramka);
+  border-radius: 14px;
+  padding: 24px;
+  transition: transform 0.3s, border-color 0.3s;
+}
+.karta:hover {
+  transform: translateY(-5px);
+  border-color: var(--turkus);
+}
+.karta h3 { color: var(--turkus); }
+
+
+
+
 /* Stopka */
 footer {
   margin-top: 60px;
