@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="pl">
+<html lang="pl" data-bs-theme="dark">
 
 <head>
   <meta charset="UTF-8">
@@ -14,6 +14,170 @@
 </head>
 
 <body>
+  <header>
+    <nav class="navbar navbar-expand-md" aria-label="Menu główne">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">VOID DRIFTER</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu"
+          aria-label="Pokaż menu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse justify-content-end" id="menu">
+          <ul class="navbar-nav">
+            <li class="nav-item"><a class="nav-link" href="index.html">Start</a></li>
+            <li class="nav-item"><a class="nav-link" href="postacie.html" aria-current="page">Postacie</a></li>
+            <li class="nav-item"><a class="nav-link" href="galeria.html">Galeria</a></li>
+            <li class="nav-item"><a class="nav-link" href="newsletter.html">Newsletter</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <div class="container">
+      <section class="sekcja">
+        <h1 class="tytul">Załoga statku</h1>
+        <p class="lead">Każda postać ma inne atuty. Wybierz profil, żeby zobaczyć statystyki.</p>
+        <div class="postacie">
+          <article class="karta postac">
+            <img src="img/Postacie/armstrong.png" alt="Neil Armstrong w skafandrze kosmicznym">
+            <div class="tekst">
+              <span class="rola">Dowódca</span>
+              <h2 class="h5 mt-2">Neil Armstrong</h2>
+              <p>Dowódca misji Apollo 11. 20 lipca 1969 roku jako pierwszy człowiek stanął na Księżycu.</p>
+              <button type="button" class="btn przycisk-ramka" data-bs-toggle="modal"
+                data-bs-target="#modal-armstrong">Zobacz profil</button>
+            </div>
+          </article>
+          <article class="karta postac">
+            <img src="img/Postacie/aldrin.jpg" alt="Buzz Aldrin w skafandrze kosmicznym">
+            <div class="tekst">
+              <span class="rola">Pilot lądownika</span>
+              <h2 class="h5 mt-2">Edwin „Buzz” Aldrin</h2>
+              <p>Pilot lądownika księżycowego Eagle. Drugi człowiek na Księżycu, który spędził na jego powierzchni razem
+                z Armstrongiem około dwóch godzin.</p>
+              <button type="button" class="btn przycisk-ramka" data-bs-toggle="modal"
+                data-bs-target="#modal-aldrin">Zobacz profil</button>
+            </div>
+          </article>
+          <article class="karta postac">
+            <img src="img/Postacie/collins.jpg" alt="Michael Collins w skafandrze kosmicznym">
+            <div class="tekst">
+              <span class="rola">Pilot modułu</span>
+              <h2 class="h5 mt-2">Michael Collins</h2>
+              <p>Pilot modułu dowodzenia Columbia. Podczas spaceru kolegów po Księżycu samotnie krążył po jego orbicie.
+              </p>
+              <button type="button" class="btn przycisk-ramka" data-bs-toggle="modal"
+                data-bs-target="#modal-collins">Zobacz profil</button>
+            </div>
+          </article>
+          <article class="karta postac">
+            <img src="img/Postacie/scifun.jpg" alt="Twórca kanału Sci-Fun">
+            <div class="tekst">
+              <span class="rola">Naukowiec</span>
+              <h2 class="h5 mt-2">Sci-Fun</h2>
+              <p>Youtuber popularyzujący kulistą ziemię, naukę i kosmos. Tłumaczy trudne tematy w przystępny i ciekawy sposób.</p>
+              <button type="button" class="btn przycisk-ramka" data-bs-toggle="modal"
+                data-bs-target="#modal-scifun">Zobacz profil</button>
+            </div>
+          </article>
+        </div>
+      </section>
+    </div>
+    <div class="modal fade" id="modal-armstrong" tabindex="-1" aria-labelledby="tytul-armstrong" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h2 class="modal-title h4" id="tytul-armstrong">Neil Armstrong</h2>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Zamknij"></button>
+          </div>
+          <div class="modal-body">
+            <p>Dowódca misji Apollo 11. 20 lipca 1969 roku jako pierwszy człowiek stanął na Księżycu.</p>
+            <ul class="statystyki">
+              <li><span>Rola</span><span>Dowódca misji</span></li>
+              <li><span>Misja</span><span>Apollo 11</span></li>
+              <li><span>Lata życia</span><span>1930 - 2012</span></li>
+              <li><span>Znany z</span><span>Pierwszy krok na Księżycu</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="modal fade" id="modal-aldrin" tabindex="-1" aria-labelledby="tytul-aldrin" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h2 class="modal-title h4" id="tytul-aldrin">Edwin „Buzz” Aldrin</h2>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Zamknij"></button>
+          </div>
+          <div class="modal-body">
+            <p>Pilot lądownika księżycowego Eagle. Drugi człowiek na Księżycu, który spędził na jego powierzchni razem z
+              Armstrongiem około dwóch godzin.</p>
+            <ul class="statystyki">
+              <li><span>Rola</span><span>Pilot lądownika</span></li>
+              <li><span>Misja</span><span>Apollo 11</span></li>
+              <li><span>Urodzony</span><span>1930</span></li>
+              <li><span>Znany z</span><span>Drugi człowiek na Księżycu</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="modal fade" id="modal-collins" tabindex="-1" aria-labelledby="tytul-collins" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h2 class="modal-title h4" id="tytul-collins">Michael Collins</h2>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Zamknij"></button>
+          </div>
+          <div class="modal-body">
+            <p>Pilot modułu dowodzenia Columbia. Podczas spaceru kolegów po Księżycu samotnie krążył po jego orbicie.
+            </p>
+            <ul class="statystyki">
+              <li><span>Rola</span><span>Pilot modułu dowodzenia</span></li>
+              <li><span>Misja</span><span>Apollo 11</span></li>
+              <li><span>Lata życia</span><span>1930 - 2021</span></li>
+              <li><span>Znany z</span><span>Samotny lot wokół Księżyca</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="modal fade" id="modal-scifun" tabindex="-1" aria-labelledby="tytul-scifun" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h2 class="modal-title h4" id="tytul-scifun">Sci-Fun</h2>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Zamknij"></button>
+          </div>
+          <div class="modal-body">
+            <p>Youtuber popularyzujący kulistą ziemię, naukę i kosmos. Tłumaczy trudne tematy w przystępny i ciekawy sposób.</p>
+            <ul class="statystyki">
+              <li><span>Rola</span><span>Popularyzator nauki</span></li>
+              <li><span>Platforma</span><span>YouTube</span></li>
+              <li><span>Kanał</span><span>Sci-Fun</span></li>
+              <li><span>Tematy</span><span>Nauka i kosmos</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </main>
+
+  <footer>
+    <div class="container stopka">
+      <p>&copy; 2026 Void Drifter. </p>
+      <nav aria-label="Menu w stopce">
+        <ul>
+          <li><a href="postacie.html">Postacie</a></li>
+          <li><a href="galeria.html">Galeria</a></li>
+          <li><a href="newsletter.html">Newsletter</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>

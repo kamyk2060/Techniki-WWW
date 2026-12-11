@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="pl">
+<html lang="pl" data-bs-theme="dark">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -10,6 +10,72 @@
   <link href="css/style.css" rel="stylesheet">
 </head>
 <body>
+  <header>
+    <nav class="navbar navbar-expand-md" aria-label="Menu główne">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">VOID DRIFTER</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-label="Pokaż menu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse justify-content-end" id="menu">
+          <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link" href="index.html">Start</a></li>
+          <li class="nav-item"><a class="nav-link" href="postacie.html">Postacie</a></li>
+          <li class="nav-item"><a class="nav-link" href="galeria.html" aria-current="page">Galeria</a></li>
+          <li class="nav-item"><a class="nav-link" href="newsletter.html">Newsletter</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <div class="container">
+      <section class="sekcja">
+        <h1 class="tytul">Galeria</h1>
+        <p class="lead">Kilka kadrów z różnych zakątków galaktyki.</p>
+        <div class="galeria">
+        <figure class="zdjecie">
+          <img src="img/Galeria/gal-1.png" alt="Planeta z pierścieniem na tle gwiazd">
+          <figcaption>Planeta z pierścieniem</figcaption>
+        </figure>
+        <figure class="zdjecie">
+          <img src="img/Galeria/gal-2.png" alt="Asteroidy w przestrzeni kosmicznej">
+          <figcaption>Pole asteroid</figcaption>
+        </figure>
+        <figure class="zdjecie">
+          <img src="img/Galeria/gal-3.png" alt="Stacja kosmiczna na orbicie">
+          <figcaption>Stacja orbitalna</figcaption>
+        </figure>
+        <figure class="zdjecie">
+          <img src="img/Galeria/gal-4.jpg" alt="Kolorowa mgławica">
+          <figcaption>Mgławica</figcaption>
+        </figure>
+        <figure class="zdjecie">
+          <img src="img/Galeria/gal-5.png" alt="Kokpit statku z panelem sterowania">
+          <figcaption>Widok z kokpitu</figcaption>
+        </figure>
+        <figure class="zdjecie">
+          <img src="img/Galeria/gal-6.png" alt="Krajobraz obcej planety">
+          <figcaption>Obca powierzchnia</figcaption>
+        </figure>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container stopka">
+      <p>&copy; 2026 Void Drifter. </p>
+      <nav aria-label="Menu w stopce">
+        <ul>
+          <li><a href="postacie.html">Postacie</a></li>
+          <li><a href="galeria.html">Galeria</a></li>
+          <li><a href="newsletter.html">Newsletter</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>

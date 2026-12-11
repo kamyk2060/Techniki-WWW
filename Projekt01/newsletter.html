@@ -1,21 +1,91 @@
 <!DOCTYPE html>
-<html lang="pl">
-
+<html lang="pl" data-bs-theme="dark">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Zapisz się na newsletter i betę gry Void Drifter.">
   <title>Newsletter | Void Drifter</title>
-  <link
-    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Orbitron:wght@700;900&display=swap"
-    rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Orbitron:wght@700;900&display=swap" rel="stylesheet">
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
   <link href="css/style.css" rel="stylesheet">
 </head>
-
 <body>
+  <header>
+    <nav class="navbar navbar-expand-md" aria-label="Menu główne">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">VOID DRIFTER</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-label="Pokaż menu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse justify-content-end" id="menu">
+          <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link" href="index.html">Start</a></li>
+          <li class="nav-item"><a class="nav-link" href="postacie.html">Postacie</a></li>
+          <li class="nav-item"><a class="nav-link" href="galeria.html">Galeria</a></li>
+          <li class="nav-item"><a class="nav-link" href="newsletter.html" aria-current="page">Newsletter</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <div class="container">
+      <div class="sekcja zapis">
+        <section>
+          <h1 class="tytul">Dołącz do bety</h1>
+          <p class="lead">Zostaw adres e-mail, a damy znać, gdy ruszą zapisy do testów i pojawią się nowe materiały.</p>
+          <ul class="korzysci">
+            <li>Wczesny dostęp do bety</li>
+            <li>Nowe zrzuty ekranu i opisy postaci</li>
+            <li>Maksymalnie jedna wiadomość w miesiącu</li>
+          </ul>
+        </section>
+        <section class="karta">
+          <h2 class="h4 mb-4">Formularz zapisu</h2>
+          <form action="#" method="post">
+            <div class="mb-3">
+              <label for="imie" class="form-label">Imię lub pseudonim</label>
+              <input type="text" class="form-control" id="imie" name="imie" required>
+            </div>
+            <div class="mb-3">
+              <label for="email" class="form-label">Adres e-mail</label>
+              <input type="email" class="form-control" id="email" name="email" required>
+            </div>
+            <div class="mb-3">
+              <label for="postac" class="form-label">Ulubiona postać</label>
+              <select class="form-select" id="postac" name="postac">
+                <option value="">Wybierz postać</option>
+                <option>Neil Armstrong</option>
+                <option>Edwin „Buzz” Aldrin</option>
+                <option>Michael Collins</option>
+                <option>Sci-Fun</option>
+              </select>
+            </div>
+            <div class="form-check mb-4">
+              <input class="form-check-input" type="checkbox" id="zgoda" name="zgoda" required>
+              <label class="form-check-label" for="zgoda">Zgadzam się na otrzymywanie wiadomości o grze.</label>
+            </div>
+            <button type="submit" class="btn przycisk w-100">Zapisz się</button>
+          </form>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container stopka">
+      <p>&copy; 2026 Void Drifter.</p>
+      <nav aria-label="Menu w stopce">
+        <ul>
+          <li><a href="postacie.html">Postacie</a></li>
+          <li><a href="galeria.html">Galeria</a></li>
+          <li><a href="newsletter.html">Newsletter</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
-
 </html>
